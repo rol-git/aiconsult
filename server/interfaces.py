@@ -7,7 +7,7 @@
 from abc import ABC, abstractmethod
 from typing import TYPE_CHECKING, Optional
 
-from agents.base import AIResponse
+from ai_models import AIResponse
 
 if TYPE_CHECKING:
     from geo.models import UserContext
